@@ -1,5 +1,10 @@
 # taller08-2bim
 
+### Integrantes
+FERNANDEZ ALULIMA HECTOR JOHAO.
+
+CELI CELI ARIANA VALENTINA.
+
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
 
